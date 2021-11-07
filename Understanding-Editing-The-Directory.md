@@ -1,6 +1,4 @@
-# Understanding Editing the Directory
-
-This overview describes how to edit the directory, understanding the parts of the directory, and how to save those changes so the site is updated.
+This overview describes the parts of the directory.
 
 ## The Editor and Folders
 
@@ -65,6 +63,7 @@ To better see how each line in the settings section connects to the resulting pa
 The `+++` at the beginning (line 1) and end of the settings area lets the site engine know that this area is the **Page Settings** area.
 
 Between the plus marks, we have:
+
 2. title - this is the main Title of the entry at the top of the page, and is also used in listings throughout the site
 3. description - this is like a 'subtitle' that will be displayed right underneath the title and should be a descriptive summary
 4. author - this will be displayed in the upper-right corner
