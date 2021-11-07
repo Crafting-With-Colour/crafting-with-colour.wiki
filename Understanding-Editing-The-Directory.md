@@ -6,7 +6,7 @@ This overview describes how to edit the directory, understanding the parts of th
 
 To start with, on the main directory GitHub page:
 
-![Screenshort of the repo for Crafting with Colour](/img/Repo-Main-Page.png)
+![Screenshort of the repo for Crafting with Colour](img/Repo-Main-Page.png)
 
 Click the ```.``` key on your keyboard.  This will change the site to a Code Editory page:
 
